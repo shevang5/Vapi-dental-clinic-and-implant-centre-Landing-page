@@ -6,15 +6,15 @@ const About = () => {
       <div className=" mx-auto">
         <div className="flex flex-col lg:flex-row gap-10 lg:gap-20 items-start">
           <div className="lg:w-1/2">
-            <span className="text-gray-500 font-medium text-sm">ABOUT VAPI DENTAL CLINIC</span>
+            <span className="text-gray-500 font-medium text-sm">ABOUT DR. ISANI'S DENTAL CLINIC</span>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-black mt-3">
-              Vapi Dental Clinic and Implant Centre
+              Dr. ISANI'S DENTAL CLINIC, ORTHODONTICS & IMPLANT CENTRE
             </h1>
 
             <div className="mt-6 text-gray-700 space-y-4">
               <p>
-                Vapi Dental Clinic &amp; Implant Centre (વાપી ડેન્ટલ ક્લિનિક એન્ડ ઇમ્પ્લાન્ટ સેન્ટર) provides comprehensive
-                dental care including implants, root canal treatment, crowns &amp; bridges, orthodontics, and cosmetic dentistry.
+                Dr. ISANI'S DENTAL CLINIC, ORTHODONTICS & IMPLANT CENTRE provides comprehensive
+                dental care including dental implants, root canal treatment, crowns & bridges, orthodontic corrections, and cosmetic dentistry.
                 We focus on safe, effective, and comfortable treatments for patients of all ages.
               </p>
 
@@ -27,11 +27,11 @@ const About = () => {
             <div className="mt-8">
               <h3 className="text-xl font-semibold text-black">About the Clinic</h3>
               <p className="mt-3 text-gray-700">
-                Located in Kheteshwar Complex, above Loafer, Chhiri, Vapi — the clinic offers modern facilities, sterile
-                procedures, and personalised treatment planning for implants and general dentistry.
+                Located in Dream heights, Vapi-Silvassa Road, Dungra, Vapi — the clinic offers modern facilities, sterile
+                procedures, and personalized treatment planning for implants, orthodontics, and comprehensive dental care.
               </p>
 
-              <p className="mt-3 text-gray-600 font-medium">📍 first floor, Kheteshwar Complex., police station, Shop no 3, Koparli Rd, near chiri, above loafer, Chhiri, Vapi, Chharwada, Gujarat 396195</p>
+              <p className="mt-3 text-gray-600 font-medium">📍 Shop. No. 104, First floor, Dream heights, Vapi-Silvassa Road, Chanod Colony, Dungra, Vapi, Gujarat 396193</p>
             </div>
           </div>
 
@@ -68,10 +68,10 @@ const About = () => {
 
             <div className="mt-6">
               <img
-                src="/images/vapi-clinic-interior.svg"
+                src="https://lh3.googleusercontent.com/p/AF1QipO3pcWlHyDe7a6K447na5KPfda7Sf38vWBhHbBn=s516-k-no"
                 alt="Vapi Dental Clinic interior"
                 className="w-full rounded-xl object-cover h-56"
-                onError={(e) => { e.target.src = 'https://via.placeholder.com/800x400?text=Vapi+Clinic'; }}
+                onError={(e) => { e.target.src = 'https://lh3.googleusercontent.com/p/AF1QipO3pcWlHyDe7a6K447na5KPfda7Sf38vWBhHbBn=s516-k-no'; }}
               />
             </div>
           </div>

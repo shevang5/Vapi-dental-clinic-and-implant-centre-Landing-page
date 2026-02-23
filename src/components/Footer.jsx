@@ -23,10 +23,10 @@ const Footer = () => {
             {/* Brand Section */}
             <div className="lg:col-span-5 space-y-6">
               <div className="flex items-center gap-2 text-black font-bold text-2xl">
-                Vapi Dental Clinic
+                Dr. ISANI'S CLINIC
               </div>
               <p className="text-gray-600 max-w-sm leading-relaxed">
-                Vapi Dental Clinic &amp; Implant Centre — comprehensive implant and dental care in Vapi.
+                Dr. ISANI'S DENTAL CLINIC, ORTHODONTICS & IMPLANT CENTRE — comprehensive dental care with expertise in implants, orthodontics, and restorative dentistry.
               </p>
               <div className="flex gap-4">
                 {['FB', 'TW', 'IG', 'LI'].map((social) => (
@@ -78,7 +78,7 @@ const Footer = () => {
 
           {/* Bottom Bar */}
           <div className="mt-16 pt-8 border-t border-gray-100 flex flex-col md:flex-row justify-between items-center gap-4">
-            <p className="text-xs text-gray-400">© 2026 Vapi Dental Clinic &amp; Implant Centre. All rights reserved.</p>
+            <p className="text-xs text-gray-400">© 2026 Dr. ISANI'S DENTAL CLINIC, ORTHODONTICS & IMPLANT CENTRE. All rights reserved.</p>
             <div className="flex gap-6 text-xs text-gray-400 font-medium">
               <span className="hover:text-black cursor-pointer">Privacy Policy</span>
               <span className="hover:text-black cursor-pointer">Terms of Service</span>

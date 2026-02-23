@@ -6,12 +6,12 @@ const TestimonialsMarquee = () => {
     {
       name: "Mysha Virani",
       role: "Property Consultant",
-      text: "I had an amazing experience at Vapi Dental Clinic! The team is so professional and caring. From simple cleaning to root canal treatment, they made everything painless. The clinic environment is very relaxing and the doctors really take time to explain everything. Highly recommended!"
+      text: "I had an amazing experience at Dr. ISANI'S DENTAL CLINIC! The team is so professional and caring. From simple cleaning to root canal treatment, they made everything painless. The clinic environment is very relaxing and the doctors really take time to explain everything. Highly recommended!"
     },
     {
       name: "Vinod Rathod",
       role: "Verified Review",
-      text: "Vapi Dental Clinic has exceptional dental services! The doctors are highly skilled and explain the entire treatment plan before starting. The staff is courteous and the clinic is immaculate. Truly outstanding experience with their precision work and reasonable pricing!"
+      text: "Dr. ISANI'S DENTAL CLINIC has exceptional dental services! The doctors are highly skilled and explain the entire treatment plan before starting. The staff is courteous and the clinic is immaculate. Truly outstanding experience with their precision work and reasonable pricing!"
     },
     {
       name: "Pratibha Agarwal",

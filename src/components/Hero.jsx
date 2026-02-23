@@ -27,7 +27,7 @@ const Hero = () => {
     <section
       id="home"
       className="relative h-screen w-full overflow-hidden bg-black"
-      aria-label="Vapi Dental Clinic and Implant Centre"
+      aria-label="Dr. ISANI'S DENTAL CLINIC, ORTHODONTICS & IMPLANT CENTRE"
     >
       <Navbar />
 
@@ -64,7 +64,7 @@ const Hero = () => {
               variants={fadeInUp}
               className="text-white text-4xl md:text-6xl font-light leading-none uppercase"
             >
-              Vapi Dental Clinic &amp; <br /> Implant Centre
+              Dr. ISANI'S DENTAL CLINIC,<br /> ORTHODONTICS &amp; IMPLANT CENTRE
               <br />
               {/* <span className="text-white/90 font-medium">વાપી ડેન્ટલ ક્લિનિક એન્ડ ઇમ્પ્લાન્ટ સેન્ટર</span> */}
             </motion.h1>
@@ -74,8 +74,8 @@ const Hero = () => {
               variants={fadeInUp}
               className="text-white/70 text-sm md:text-base max-w-lg"
             >
-              Vapi Dental Clinic and Implant Centre — Vapi's trusted clinic for implants, general dentistry,
-              and cosmetic care. Expert treatment delivered with comfort and care.
+              Dr. ISANI'S DENTAL CLINIC, ORTHODONTICS & IMPLANT CENTRE — Vapi's trusted clinic for implants, orthodontics,
+              and comprehensive dental care. Expert treatment delivered with comfort and care.
             </motion.p>
 
             {/* Service Tags */}
@@ -114,7 +114,7 @@ const Hero = () => {
               transition={{ delay: 1, duration: 0.8 }}
               className="text-white/80 text-lg font-bold max-w-xs text-right"
             >
-              First floor, Kheteshwar Complex, Koparli Rd, Chhiri — Open · Closes 9 pm
+              Shop. No. 104, First floor, Dream heights, Vapi-Silvassa Road — Open · Closes 8:30 pm
             </motion.p>
 
             {/* Doctor Card */}
@@ -139,12 +139,12 @@ const Hero = () => {
                 }}
               />
               <div>
-                <h2 className="font-bold text-gray-900 text-sm">Vapi Dental Clinic &amp; Implant Centre</h2>
-                {/* <p className="text-xs text-gray-500">વાપી ડેન્ટલ ક્લિનિક એન્ડ ઇમ્પ્લાન્ટ સેન્ટર</p> */}
+                <h2 className="font-bold text-gray-900 text-sm">Dr. ISANI'S DENTAL CLINIC</h2>
+                {/* <p className="text-xs text-gray-500">ડૉક્ટર ઈસાનીનું ડેન્ટલ ક્લિનિક</p> */}
                 <div className="flex items-center gap-2 mt-1 flex-wrap">
-                  <span className="text-[10px] font-bold bg-gray-100 px-2 py-1 rounded">⭐ 5.0 (16)</span>
-                  <span className="text-[10px] text-gray-400">Open · Closes 9 pm</span>
-                  <a href="tel:09512695910" className="text-[10px] text-gray-700 font-semibold">095126 95910</a>
+                  <span className="text-[10px] font-bold bg-gray-100 px-2 py-1 rounded">⭐ 5.0 (146)</span>
+                  <span className="text-[10px] text-gray-400">Open · Closes 8:30 pm</span>
+                  <a href="tel:07861081088" className="text-[10px] text-gray-700 font-semibold">078610 81088</a>
                 </div>
               </div>
             </motion.div>

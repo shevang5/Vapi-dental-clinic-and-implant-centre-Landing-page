@@ -30,7 +30,7 @@ const Contact = () => {
             Contact Us
           </span>
           <h2 className="text-4xl md:text-6xl font-medium tracking-tight text-gray-900">
-            Contact Vapi Dental Clinic &amp; Implant Centre
+            Contact Dr. ISANI'S DENTAL CLINIC, ORTHODONTICS & IMPLANT CENTRE
           </h2>
         </div>
 
@@ -54,7 +54,7 @@ const Contact = () => {
             </div>
             <div>
               <p className="text-[10px] uppercase font-bold text-gray-900 tracking-wider">Phone Number</p>
-              <p className="font-bold text-gray-900">095126 95910</p>
+              <p className="font-bold text-gray-900">078610 81088</p>
             </div>
           </div>
 
@@ -65,7 +65,7 @@ const Contact = () => {
             </div>
             <div>
               <p className="text-[10px] uppercase font-bold text-gray-900 tracking-wider">Our Office</p>
-              <p className="font-bold text-gray-900">first floor, Kheteshwar Complex., Shop no 3, Koparli Rd, Chhiri, Vapi, Gujarat 396195</p>
+              <p className="font-bold text-gray-900">Shop. No. 104, First floor, Dream heights, Vapi-Silvassa Road, Chanod Colony, Dungra, Vapi, Gujarat 396193</p>
             </div>
           </div>
         </div>

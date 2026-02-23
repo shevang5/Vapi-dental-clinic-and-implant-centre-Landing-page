@@ -6,7 +6,7 @@ const Navbar = () => {
     <nav className="fixed top-0 left-0 right-0 z-[100] flex items-center justify-between px-4 sm:px-6 md:px-24 py-4 md:py-6">
       {/* Logo */}
       <div className="flex items-center gap-2 text-white font-bold text-sm sm:text-lg md:text-2xl">
-        Dr Nandkumar
+        Dr. ISANI'S CLINIC
       </div>
 
       {/* Nav Links */}
